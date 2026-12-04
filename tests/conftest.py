@@ -4,8 +4,6 @@ import pytest
 
 # Run the tests from the root directory
 sys.path.append(os.getcwd())
-os.environ["PYSPARK_PYTHON"] = sys.executable
-os.environ["PYSPARK_DRIVER_PYTHON"] = sys.executable
 
 
 # Returning a Spark Session
