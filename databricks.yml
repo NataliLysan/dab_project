@@ -52,8 +52,10 @@ targets:
     #  catalog: dbw_dev_gmwestcentral_7405614321352584
     #  schema: test
     permissions:
-      - user_name: elesvi@gmail.com
+      - service_principal_name: 6b26c37b-f575-4fb2-a1fc-25c9aa6d86c5
         level: CAN_MANAGE
+    run_as:
+      service_principal_name: 6b26c37b-f575-4fb2-a1fc-25c9aa6d86c5 
   prod:
     mode: production
     variables:
@@ -69,5 +71,7 @@ targets:
     #  catalog: dbw_dev_gmwestcentral_7405614321352584
     #  schema: prod
     permissions:
-      - user_name: elesvi@gmail.com
+      - service_principal_name: 3755053d-34a7-4125-8ebf-00fccc779005
         level: CAN_MANAGE
+    run_as:
+      service_principal_name: 3755053d-34a7-4125-8ebf-00fccc779005
